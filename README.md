@@ -26,4 +26,4 @@ npm run dev
 
 ## Live Demo
 
-[View live project]([your-vercel-url-here](https://kanban-board-henna-three.vercel.app/))
+[View live project](https://kanban-board-henna-three.vercel.app/)
